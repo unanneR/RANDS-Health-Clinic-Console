@@ -1,0 +1,7 @@
+C:\Users\USER-PC\source\repos\ClinicPatientManagementSystem\bin\Debug\ClinicPatientManagementSystem.exe.config
+C:\Users\USER-PC\source\repos\ClinicPatientManagementSystem\bin\Debug\ClinicPatientManagementSystem.exe
+C:\Users\USER-PC\source\repos\ClinicPatientManagementSystem\bin\Debug\ClinicPatientManagementSystem.pdb
+C:\Users\USER-PC\source\repos\ClinicPatientManagementSystem\obj\Debug\ClinicPatientManagementSystem.csproj.AssemblyReference.cache
+C:\Users\USER-PC\source\repos\ClinicPatientManagementSystem\obj\Debug\ClinicPatientManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\USER-PC\source\repos\ClinicPatientManagementSystem\obj\Debug\ClinicPatientManagementSystem.exe
+C:\Users\USER-PC\source\repos\ClinicPatientManagementSystem\obj\Debug\ClinicPatientManagementSystem.pdb
